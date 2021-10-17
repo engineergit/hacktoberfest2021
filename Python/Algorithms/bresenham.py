@@ -6,6 +6,8 @@
 
 
 import matplotlib.pyplot as plt
+import utils.transport
+import utils.session
 def bresenham(x1,y1,x2, y2):
 
 	m = 2 * (y2 - y1)
